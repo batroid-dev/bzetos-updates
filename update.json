@@ -1,0 +1,11 @@
+{
+  "latest_version": "13.1",
+  "codename": "Hallucination",
+  "update_type": "minor",
+  "changelog": [
+    "BzetOS 13.1 (Hallucination) kararlı sürüm"
+  ],
+  "package_url": "",
+  "sha256": "",
+  "reboot_required": false
+}
